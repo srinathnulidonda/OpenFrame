@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/src/main/res/drawable/ic_launcher_foreground.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:pathData="M31 48Q31 40.5 38.5 39.5L68.5 35.7Q77 34.8 77 43.5V63.5Q77 71 69.5 71.4L39.5 73Q31 73.4 31 65Z"
+        android:strokeWidth="5.4"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M49 46.5L63.5 54.3L49 62Z"
+        android:fillColor="#FFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineJoin="round" />
+</vector>

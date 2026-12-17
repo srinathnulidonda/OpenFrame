@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- feature/settings/src/main/res/values/strings.xml -->
+<resources>
+    <string name="settings_playback_section">Playback</string>
+    <string name="settings_resume_title">Remember playback position</string>
+    <string name="settings_resume_subtitle">Resume videos where you stopped.</string>
+    <string name="settings_keep_screen_on_title">Keep screen on</string>
+    <string name="settings_keep_screen_on_subtitle">Prevent the screen from turning off while a video plays.</string>
+    <string name="settings_about_section">About</string>
+    <string name="settings_about_title">OpenFrame</string>
+    <string name="settings_version">Version %1$s</string>
+</resources>

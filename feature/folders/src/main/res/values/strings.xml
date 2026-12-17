@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- feature/folders/src/main/res/values/strings.xml -->
+<resources>
+    <string name="folders_unnamed">Unnamed folder</string>
+    <string name="folders_empty_title">No folders yet</string>
+    <string name="folders_empty_message">Folders that contain videos will appear here.</string>
+    <string name="folders_load_failed_title">Couldn\'t load folders</string>
+    <string name="folders_load_failed_message">Something went wrong while reading your library.</string>
+    <string name="folder_empty_title">This folder is empty</string>
+    <string name="folder_empty_message">Videos in this folder will appear here.</string>
+    <plurals name="folders_video_count">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d videos</item>
+    </plurals>
+</resources>

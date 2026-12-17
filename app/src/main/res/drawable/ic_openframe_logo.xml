@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/src/main/res/drawable/ic_openframe_logo.xml -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="52dp"
+    android:height="45dp"
+    android:viewportWidth="52"
+    android:viewportHeight="45">
+    <group
+        android:translateX="-28"
+        android:translateY="-32">
+        <path
+            android:pathData="M31 48Q31 40.5 38.5 39.5L68.5 35.7Q77 34.8 77 43.5V63.5Q77 71 69.5 71.4L39.5 73Q31 73.4 31 65Z"
+            android:strokeWidth="5.4"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="18"
+                    android:startY="18"
+                    android:endX="90"
+                    android:endY="90">
+                    <item
+                        android:color="#FF3B9BFF"
+                        android:offset="0" />
+                    <item
+                        android:color="#FF0A3FB5"
+                        android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+        <path
+            android:pathData="M49 46.5L63.5 54.3L49 62Z"
+            android:strokeWidth="2.8"
+            android:strokeLineJoin="round">
+            <aapt:attr name="android:fillColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="18"
+                    android:startY="18"
+                    android:endX="90"
+                    android:endY="90">
+                    <item
+                        android:color="#FF3B9BFF"
+                        android:offset="0" />
+                    <item
+                        android:color="#FF0A3FB5"
+                        android:offset="1" />
+                </gradient>
+            </aapt:attr>
+            <aapt:attr name="android:strokeColor">
+                <gradient
+                    android:type="linear"
+                    android:startX="18"
+                    android:startY="18"
+                    android:endX="90"
+                    android:endY="90">
+                    <item
+                        android:color="#FF3B9BFF"
+                        android:offset="0" />
+                    <item
+                        android:color="#FF0A3FB5"
+                        android:offset="1" />
+                </gradient>
+            </aapt:attr>
+        </path>
+    </group>
+</vector>

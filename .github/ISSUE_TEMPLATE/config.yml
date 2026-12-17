@@ -1,0 +1,9 @@
+# .github/ISSUE_TEMPLATE/config.yml
+blank_issues_enabled: false
+contact_links:
+  - name: 🔒 Report a security vulnerability
+    url: https://github.com/srinathnulidonda/OpenFrame/security/advisories/new
+    about: Please report vulnerabilities privately. Do not open a public issue.
+  - name: 💬 Questions & ideas
+    url: https://github.com/srinathnulidonda/OpenFrame/discussions
+    about: Ask a question or float an idea before filing a feature request.

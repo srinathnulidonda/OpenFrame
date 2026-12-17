@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- feature/playlists/src/main/res/values/strings.xml -->
+<resources>
+    <string name="playlists_empty_title">No playlists yet</string>
+    <string name="playlists_empty_message">Create a playlist to group your favorite videos.</string>
+    <string name="playlists_new">New playlist</string>
+    <string name="playlists_name_label">Playlist name</string>
+    <string name="playlists_create">Create</string>
+    <string name="playlists_cancel">Cancel</string>
+    <string name="playlists_save">Save</string>
+    <string name="playlists_delete">Delete</string>
+    <string name="playlists_delete_title">Delete playlist</string>
+    <string name="playlists_delete_message">Delete %1$s? The videos on your device won\'t be removed.</string>
+    <string name="playlists_delete_action">Delete %1$s</string>
+    <string name="playlists_add_videos">Add videos</string>
+    <string name="playlists_picker_empty">No videos available to add.</string>
+    <string name="playlists_detail_empty">This playlist has no videos yet.</string>
+    <string name="playlists_remove_video">Remove %1$s from playlist</string>
+    <string name="playlists_not_found_title">Playlist not found</string>
+    <string name="playlists_not_found_message">This playlist no longer exists.</string>
+    <plurals name="playlists_video_count">
+        <item quantity="one">%1$d video</item>
+        <item quantity="other">%1$d videos</item>
+    </plurals>
+</resources>

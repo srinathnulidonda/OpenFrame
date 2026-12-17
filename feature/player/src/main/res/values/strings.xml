@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- feature/player/src/main/res/values/strings.xml -->
+<resources>
+    <string name="player_back">Back</string>
+    <string name="player_play">Play</string>
+    <string name="player_pause">Pause</string>
+    <string name="player_seek_back">Rewind %1$d seconds</string>
+    <string name="player_seek_forward">Forward %1$d seconds</string>
+    <string name="player_landscape">Switch to landscape</string>
+    <string name="player_portrait">Switch to portrait</string>
+    <string name="player_seek_position">Seek position</string>
+    <string name="player_position_of_duration">%1$s of %2$s</string>
+    <string name="player_toggle_controls">Show or hide controls</string>
+    <string name="player_error_title">Can\'t play this video</string>
+    <string name="player_unavailable_message">This video is no longer available.</string>
+    <string name="player_error_source">The video file couldn\'t be opened.</string>
+    <string name="player_error_format">This video format isn\'t supported on this device.</string>
+    <string name="player_error_unknown">Something went wrong during playback.</string>
+</resources>

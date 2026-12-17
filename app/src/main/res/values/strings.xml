@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- app/src/main/res/values/strings.xml -->
+<resources>
+    <string name="app_name">OpenFrame</string>
+    <string name="nav_videos">Videos</string>
+    <string name="nav_folders">Folders</string>
+    <string name="nav_playlists">Playlists</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_search">Search</string>
+    <string name="action_back">Back</string>
+    <string name="coming_soon_title">%1$s is coming soon</string>
+    <string name="coming_soon_message">This section isn\'t available yet.</string>
+</resources>

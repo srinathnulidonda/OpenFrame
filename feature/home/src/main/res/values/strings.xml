@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- feature/home/src/main/res/values/strings.xml -->
+<resources>
+    <string name="home_continue_watching">Continue watching</string>
+    <string name="home_resume">Resume</string>
+    <string name="home_time_left">%1$s left</string>
+    <string name="home_recently_added">Recently added</string>
+    <string name="home_all_videos">All videos</string>
+    <string name="empty_title">No videos yet</string>
+    <string name="empty_message">Videos saved on this device will appear here.</string>
+    <string name="load_failed_title">Couldn\'t load videos</string>
+    <string name="load_failed_message">Something went wrong while reading your library.</string>
+    <string name="video_more_options">More options</string>
+    <string name="video_action_play">Play</string>
+    <string name="video_action_share">Share</string>
+    <string name="video_action_details">Details</string>
+    <string name="video_share_title">Share video</string>
+    <string name="video_share_failed">Couldn\'t share this video</string>
+    <string name="video_details_title">Details</string>
+    <string name="video_details_name">Name</string>
+    <string name="video_details_duration">Duration</string>
+    <string name="video_details_resolution">Resolution</string>
+    <string name="video_details_added">Added</string>
+    <string name="video_details_close">Close</string>
+</resources>

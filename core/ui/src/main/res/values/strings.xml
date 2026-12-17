@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- core/ui/src/main/res/values/strings.xml -->
+<resources>
+    <string name="loading">Loading</string>
+    <string name="action_retry">Try again</string>
+    <string name="meta_join">%1$s &#183; %2$s</string>
+    <string name="date_today">Today</string>
+    <string name="date_yesterday">Yesterday</string>
+    <string name="permission_title">Allow video access</string>
+    <string name="permission_message">OpenFrame needs access to the videos on this device to show and play them.</string>
+    <string name="permission_allow">Allow access</string>
+    <string name="permission_open_settings">Open settings</string>
+</resources>
